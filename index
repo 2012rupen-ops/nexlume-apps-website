@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10172a">
+<meta name="description" content="NEXLUME APPS builds useful, innovative mobile apps, business tools and games.">
+<title>NEXLUME APPS | One Brand. Many Possibilities.</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f7f9fc;color:#182238;line-height:1.6}
+header{background:#10172a;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:800;letter-spacing:2px;color:#fff}
+.logo span{color:#61c5ff}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:#e5edf8;text-decoration:none;font-size:14px}
+nav a:hover{color:#61c5ff}
+.hero{background:linear-gradient(135deg,#10172a,#173b68,#176b83);color:white;text-align:center;padding:105px 20px 115px}
+.hero .tag{color:#8de0ff;text-transform:uppercase;letter-spacing:4px;font-size:13px;font-weight:bold}
+.hero h1{font-size:clamp(42px,8vw,76px);margin:18px 0;letter-spacing:3px}
+.hero p{max-width:680px;margin:auto;color:#e0eaf5;font-size:18px}
+.actions{margin-top:32px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 25px;border-radius:7px;text-decoration:none;font-weight:bold}
+.primary{background:#62d0f4;color:#102039}
+.secondary{border:1px solid #b8d9ef;color:white}
+section{padding:75px 7%}
+.section-title{text-align:center;font-size:32px;margin-bottom:12px}
+.section-sub{text-align:center;color:#69758a;max-width:650px;margin:0 auto 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1100px;margin:auto}
+.card{background:white;border:1px solid #e5eaf1;border-radius:14px;padding:28px;box-shadow:0 8px 25px #15233a0b}
+.card .symbol{font-size:32px;margin-bottom:12px}
+.card h3{margin-bottom:9px;font-size:20px}
+.card p{color:#667287;font-size:15px}
+.highlight{background:#edf5fc}
+.about{max-width:850px;margin:auto;text-align:center}
+.about p{color:#657187;font-size:17px;margin-top:15px}
+.cta{text-align:center;background:#142944;color:white}
+.cta p{color:#d4e3f2;margin:12px auto 25px}
+footer{background:#0c1425;color:#c4cfdd;padding:30px 7%;text-align:center;font-size:14px}
+footer a{color:#8bdcff;text-decoration:none;margin:0 9px}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center;gap:13px}.hero{padding:75px 18px}.hero p{font-size:16px}section{padding:55px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">NEXLUME<span>.</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#apps">Our Apps</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tag">Apps · Technology · Innovation</div>
+  <h1>NEXLUME APPS</h1>
+  <p>Discover useful apps, smarter business tools and entertaining digital experiences. One growing platform for many possibilities.</p>
+  <div class="actions">
+    <a class="btn primary" href="#apps">Explore Our Apps</a>
+    <a class="btn secondary" href="#about">Discover Nexlume</a>
+  </div>
+</section>
+
+<section id="apps">
+  <h2 class="section-title">Explore Our World</h2>
+  <p class="section-sub">A growing collection of digital products designed to make everyday life and work easier.</p>
+  <div class="grid">
+    <article class="card">
+      <div class="symbol">☕</div>
+      <h3>Cafe Software</h3>
+      <p>A practical Android point-of-sale solution for cafe and restaurant operations.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">🎮</div>
+      <h3>Mobile Games</h3>
+      <p>Fun and engaging gaming experiences for different ages and interests.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">💼</div>
+      <h3>Business Tools</h3>
+      <p>Digital tools to help individuals and businesses work smarter.</p>
+    </article>
+    <article class="card">
+      <div class="symbol">📚</div>
+      <h3>Learning Apps</h3>
+      <p>Useful learning experiences designed for curious minds.</p>
+    </article>
+  </div>
+</section>
+
+<section class="highlight" id="about">
+  <div class="about">
+    <h2 class="section-title">One Brand. Many Possibilities.</h2>
+    <p>NEXLUME APPS is a growing digital product brand. Our goal is to create accessible, practical and enjoyable software across business, entertainment and learning.</p>
+    <p>We are building a collection of products, with more applications planned for the future.</p>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p>Questions, feedback or business enquiries? We'd love to hear from you.</p>
+  <a class="btn primary" href="mailto:suvidhapoint2024@gmail.com">Email NEXLUME</a>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> NEXLUME APPS. All rights reserved.</p>
+  <p style="margin-top:12px">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="mailto:suvidhapoint2024@gmail.com">Contact</a>
+  </p>
+</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
